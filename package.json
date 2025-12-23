@@ -1,0 +1,16 @@
+{
+  "name": "spaceman-bot",
+  "version": "3.0.1",
+  "description": "Spaceman Bot - Premium Broadcast System",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "sqlite3": "^5.1.6",
+    "node-telegram-bot-api": "^0.61.0",
+    "dotenv": "^16.0.3"
+  }
+}
